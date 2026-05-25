@@ -2,6 +2,8 @@
 
 A data science portfolio project exploring personal nutrition and body composition data exported from [MacroFactor](https://macrofactorapp.com/).
 
+This project serves a dual purpose: it's a genuine analysis of my own health data, and an intentional experiment in using [Claude Code](https://claude.ai/code) as a collaborative tool throughout the data science workflow — from project scaffolding and EDA to feature engineering and insight documentation. I'm experienced with this kind of work independently; the goal here was to explore how AI assistance fits into the process and where it adds (or doesn't add) value.
+
 ## Goals
 
 - Exploratory data analysis (EDA) of nutrition intake, body weight, and energy expenditure
