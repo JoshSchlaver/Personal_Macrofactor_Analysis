@@ -8,7 +8,7 @@ This project serves a dual purpose: it's a genuine analysis of my own health dat
 
 - Exploratory data analysis (EDA) of nutrition intake, body weight, and energy expenditure
 - Identify patterns and trends over time
-- Potential downstream analyses: habit clustering, adherence patterns, predictive modeling
+- Modeling: detrended calorie–weight correlation, consistency regression, week-type clustering
 
 ## Project Structure
 
@@ -17,7 +17,8 @@ This project serves a dual purpose: it's a genuine analysis of my own health dat
 │   ├── raw/          # Original MacroFactor CSV exports (gitignored)
 │   └── processed/    # Cleaned/transformed data (gitignored)
 ├── notebooks/        # Jupyter notebooks
-│   └── 01_eda.ipynb  # Exploratory data analysis
+│   ├── 01_eda.ipynb  # Exploratory data analysis
+│   └── 02_modeling.ipynb  # Consistency & weight loss modeling
 ├── src/              # Reusable helper functions
 └── requirements.txt
 ```
